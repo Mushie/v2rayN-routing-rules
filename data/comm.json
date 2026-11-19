@@ -19,7 +19,8 @@
       "geosite:x",
       "geosite:line",
       "geosite:category-cryptocurrency",
-      "geosite:openai"
+      "geosite:openai",
+      "geosite:anthropic"
     ],
     "enabled": true,
     "remarks": "bwh-dc6\u4EE3\u7406\u57DF\u540D"
@@ -42,7 +43,8 @@
   {
     "outboundTag": "direct",
     "domain": [
-      "geosite:microsoft"
+      "geosite:microsoft",
+      "geosite:category-pt"
     ],
     "enabled": true,
     "remarks": "\u81EA\u5B9A\u4E49\u7ED5\u8FC7\u57DF\u540D\n"
